@@ -4,7 +4,7 @@ An end-to-end analytics project on 10 UnionBank unit investment trust funds (UIT
 
 **Live dashboard:** [https://public.tableau.com/views/UnionBankUITFPerformance2018-2024/UnionUITFPerformance2018-2024?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link]
 
-![Dashboard preview](images/dashboard.png)
+![Dashboard preview](dashboard.png)
 
 ## Questions
 
