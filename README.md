@@ -2,7 +2,7 @@
 
 An end-to-end analytics project on 10 UnionBank unit investment trust funds (UITFs): cleaning raw price data in **Excel**, analyzing it in **PostgreSQL**, and presenting the results in a **Tableau Public** dashboard.
 
-**Live dashboard:** [paste your Tableau Public link here]
+**Live dashboard:** [https://public.tableau.com/views/UnionBankUITFPerformance2018-2024/UnionUITFPerformance2018-2024?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link]
 
 ![Dashboard preview](images/dashboard.png)
 
@@ -35,14 +35,14 @@ An end-to-end analytics project on 10 UnionBank unit investment trust funds (UIT
 
 ## Data
 
-- **Source:** Kaggle, [UnionBank PH UITF 5+ yrs Daily Data](https://www.kaggle.com/datasets/bwandowando/unionbank-uitf-5-yrs-daily-data) by bwandowando. License: [check the license on the Kaggle page and note it here].
+- **Source:** Kaggle, [UnionBank PH UITF 5+ yrs Daily Data](https://www.kaggle.com/datasets/bwandowando/unionbank-uitf-5-yrs-daily-data?select=DailyHistorical.csv) by bwandowando. License: [https://creativecommons.org/publicdomain/zero/1.0/].
 - **Contents:** daily price per unit (NAVPU) for 10 funds, plus a fund lookup table (name, currency, risk level).
 - **Size:** 21,239 raw rows, 13,000+ after cleaning. Dates run from May 2018 to January 2024.
 - The raw files are not included in this repository. Download them from the link above.
 
 ## Data cleaning
 
-The raw data had duplicates, conflicting rows, one impossible price and inconsistent labels. Full details are in [cleaning_notes.md](docs/cleaning_notes.md). In short:
+The raw data had duplicates, conflicting rows, one impossible price and inconsistent labels. Full details are in [cleaning_notes.md](cleaning_notes.md). In short:
 
 - Removed **8,011 exact duplicate rows** (21,239 to 13,228).
 - Removed **1 impossible price** (117,192,126 for a fund that trades around 100).
@@ -52,7 +52,7 @@ The raw data had duplicates, conflicting rows, one impossible price and inconsis
 
 ## Method
 
-All metrics are calculated from NAVPU. Full queries are in [uitf_analysis.sql](sql/uitf_analysis.sql).
+All metrics are calculated from NAVPU. Full queries are in [uitf_analysis.sql](uitf_analysis.sql).
 
 - **Yearly growth:** `(last price / first price) ^ (365.25 / days) - 1`, so funds with different start dates can be compared.
 - **Volatility:** standard deviation of daily returns (using `LAG()`), multiplied by the square root of 252 trading days.
