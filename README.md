@@ -37,7 +37,7 @@ An end-to-end analytics project on 10 UnionBank unit investment trust funds (UIT
 
 - **Source:** Kaggle, [UnionBank PH UITF 5+ yrs Daily Data](https://www.kaggle.com/datasets/bwandowando/unionbank-uitf-5-yrs-daily-data?select=DailyHistorical.csv) by bwandowando. License: https://creativecommons.org/publicdomain/zero/1.0/.
 - **Contents:** daily price per unit (NAVPU) for 10 funds, plus a fund lookup table (name, currency, risk level).
-- **Size:** 21,239 raw rows, 13,000+ after cleaning. Dates run from May 2018 to January 2024.
+- **Size:** 21,239 raw rows, 13,198 after cleaning. Dates run from May 2018 to January 2024.
 - The raw files are not included in this repository. Download them from the link above.
 
 ## Data cleaning
@@ -65,12 +65,9 @@ SQL features used: CTEs, window functions (`LAG`, `FIRST_VALUE`), `DISTINCT ON`,
 ```
 .
 ├── README.md
-├── sql/
-│   └── uitf_analysis.sql      schema, cleaning, validation, analysis queries
-├── docs/
-│   └── cleaning_notes.md      every data issue found and how it was handled
-└── images/
-    └── dashboard.png          screenshot of the Tableau dashboard
+├── uitf_analysis.sql
+├── cleaning_notes.md
+└── dashboard.png
 ```
 
 ## How to reproduce
