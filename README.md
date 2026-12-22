@@ -73,7 +73,7 @@ SQL features used: CTEs, window functions (`LAG`, `FIRST_VALUE`), `DISTINCT ON`,
 ## How to reproduce
 
 1. Download the dataset from Kaggle and clean it in Excel as described in `cleaning_notes.md` (steps 1 to 3).
-2. Create a PostgreSQL database and run `sql/uitf_analysis.sql` from the top. Import the two CSVs where the script says to.
+2. Create a PostgreSQL database and run `uitf_analysis.sql` from the top. Import the two CSVs where the script says to.
 3. Run the queries in section 5 and 6 and export each result as CSV.
 4. Open the CSVs in Tableau Public and rebuild the charts.
 
