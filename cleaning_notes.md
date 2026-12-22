@@ -11,7 +11,7 @@ a daily price table (21,239 rows) and a fund lookup table (10 rows).
 | 1 | Excel | Exact duplicate rows | Removed | 21,239 to 13,228 (8,011 removed) |
 | 2 | Excel | One impossible price | Removed | 13,228 to 13,227 (1 removed) |
 | 3 | Excel | Inconsistent currency labels in the fund table | Standardized | 10 rows edited |
-| 4 | PostgreSQL | 16 fund-date pairs with conflicting rows | Kept one row where the price matched, dropped both where it did not | 13,198 to *[fill in: run `SELECT COUNT(*) FROM daily_prices_clean;`]* |
+| 4 | PostgreSQL | 16 fund-date pairs with conflicting rows | Kept one row where the price matched, dropped both where it did not | 13,227 to 13,200 |
 | 5 | PostgreSQL | Swapped prices for funds 205 and 206 on 2022-09-19 | Removed both rows | 13,200 to 13,198 (2 removed) |
 | 6 | Analysis | `ytd` and `yoy` on mixed scales | Not used; returns calculated from NAVPU | n/a |
 
