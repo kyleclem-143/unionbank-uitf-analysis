@@ -2,7 +2,7 @@
 
 An end-to-end analytics project on 10 UnionBank unit investment trust funds (UITFs): cleaning raw price data in **Excel**, analyzing it in **PostgreSQL**, and presenting the results in a **Tableau Public** dashboard.
 
-**Live dashboard:** [https://public.tableau.com/views/UnionBankUITFPerformance2018-2024/UnionUITFPerformance2018-2024?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link]
+**Live dashboard:** [Open in Tableau Public](https://public.tableau.com/app/profile/francis.clemente8655/viz/UnionBankUITFPerformance2018-2024/UnionUITFPerformance2018-2024?publish=yes)
 
 ![Dashboard preview](dashboard.png)
 
@@ -14,28 +14,28 @@ An end-to-end analytics project on 10 UnionBank unit investment trust funds (UIT
 
 ## Key findings
 
-- **Risk did not pay off in this period.** The two most volatile funds (annual volatility of about 20%), the PHP Equity Fund and the PSE Index Tracker Fund, lost about 2.1% and 1.7% a year. Fixed income funds earned between 2.2% and 6.7% a year with far less price movement.
+- **Higher risk was not rewarded from May 2018 to January 2024.** The two most volatile funds (annual volatility of about 20%), the PHP Equity Fund and the PSE Index Tracker Fund, lost about 2.1% and 1.7% a year. Fixed income funds earned between 2.2% and 6.7% a year with far less price movement.
 - **The COVID crash hit stock funds hardest.** The PSE Index Tracker fell 39.5% and had not recovered its pre-crash high by January 2024. The PHP Equity Fund fell 39.3% and needed 600 days.
 - **Fixed income funds barely noticed.** They fell 6% or less and were back at their highs in 15 to 78 days.
 
-| Fund | Risk level | Yearly growth | COVID drop | Days to recover |
-|------|-----------|--------------|-----------|----------------|
-| PHP Tax Exempt Fixed Income | Moderately Conservative | +6.72% | -5.18% | 20 |
-| PHP Fixed Income | Moderately Conservative | +4.50% | -4.08% | 15 |
-| PHP Short Term Fixed Income | Moderately Conservative | +3.08% | -0.43% | 15 |
-| USD Fixed Income | Moderately Conservative | +2.77% | -5.91% | 78 |
-| USD Short Term Fixed Income* | Moderately Conservative | +2.24% | -1.33% | 50 |
-| PHP Balanced | Aggressive | +2.25% | -21.12% | 236 |
-| PHP Capital Accumulation | Moderately Aggressive | +1.78% | -13.44% | 134 |
-| USD Capital Accumulation | Moderately Aggressive | +0.01% | -14.45% | 231 |
-| PSE Index Tracker | Aggressive | -1.65% | -39.53% | not recovered |
-| PHP Equity | Aggressive | -2.08% | -39.34% | 600 |
+| Fund | Risk level | Yearly growth | Volatility | COVID drop | Days to recover |
+|---|---|---|---|---|---|
+| PHP Tax Exempt Fixed Income | Moderately Conservative | +6.72% | 4.14% | -5.18% | 20 |
+| PHP Fixed Income | Moderately Conservative | +4.50% | 4.07% | -4.08% | 15 |
+| PHP Short Term Fixed Income | Moderately Conservative | +3.08% | 0.76% | -0.43% | 15 |
+| USD Fixed Income | Moderately Conservative | +2.77% | 3.22% | -5.91% | 78 |
+| USD Short Term Fixed Income* | Moderately Conservative | +2.24% | 1.02% | -1.33% | 50 |
+| PHP Balanced | Aggressive | +2.25% | 10.62% | -21.12% | 236 |
+| PHP Capital Accumulation | Moderately Aggressive | +1.78% | 7.12% | -13.44% | 134 |
+| USD Capital Accumulation | Moderately Aggressive | +0.01% | 6.98% | -14.45% | 231 |
+| PSE Index Tracker | Aggressive | -1.65% | 20.65% | -39.53% | not recovered |
+| PHP Equity | Aggressive | -2.08% | 20.02% | -39.34% | 600 |
 
 \*Launched in October 2019, so its growth covers a shorter period.
 
 ## Data
 
-- **Source:** Kaggle, [UnionBank PH UITF 5+ yrs Daily Data](https://www.kaggle.com/datasets/bwandowando/unionbank-uitf-5-yrs-daily-data?select=DailyHistorical.csv) by bwandowando. License: [https://creativecommons.org/publicdomain/zero/1.0/].
+- **Source:** Kaggle, [UnionBank PH UITF 5+ yrs Daily Data](https://www.kaggle.com/datasets/bwandowando/unionbank-uitf-5-yrs-daily-data?select=DailyHistorical.csv) by bwandowando. License: https://creativecommons.org/publicdomain/zero/1.0/.
 - **Contents:** daily price per unit (NAVPU) for 10 funds, plus a fund lookup table (name, currency, risk level).
 - **Size:** 21,239 raw rows, 13,000+ after cleaning. Dates run from May 2018 to January 2024.
 - The raw files are not included in this repository. Download them from the link above.
